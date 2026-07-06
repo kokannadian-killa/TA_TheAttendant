@@ -64,7 +64,7 @@ Each family member gets their own Attendant — a unique AI character with a nam
 - Avatar Skins ($3.99–$4.99) — Cyberpunk, Wizard, Astronaut, Military
 - Voice Packs ($4.99–$5.99) — British Butler, Cybernetic, Regional accents
 - Family Bundle ($24.99) — All personalities + skins + voices (save 40%)
-- Base Station Hardware ($79.99) — Physical kitchen orb device (Old Phone Or Laptop Works Until BaseStations Obtained)
+- Base Station Hardware ($79.99) — Physical kitchen orb device (an old phone or laptop works until physical base stations are obtained)
 - Smart Home Module ($14.99) — Hue, Nest, Zigbee integration
 - Jeeves Extensions ($19.99–$29.99) — Executor, Focus, Silo, Mechanic, Counsel, Hearth
 
@@ -102,7 +102,7 @@ Regenerate scaffolds: `python3 scripts/generate-jeeves-modules.py`
 
 ## Quick Start
 
-**Contributors:** see [ROADMAP.md] for the living checklist, checkpoints (CP-01…CP-08), and multitask agent waves. For **quick debug breaks** between waves, use [docs/DEBUG_CHECKLIST.md](docs/DEBUG_CHECKLIST.md) and `bash scripts/intermission.sh all-fast`.
+**Contributors:** see [ROADMAP.md](ROADMAP.md) for the living checklist, checkpoints (CP-01…CP-08), and multitask agent waves. For **quick debug breaks** between waves, use [docs/DEBUG_CHECKLIST.md](docs/DEBUG_CHECKLIST.md) and `bash scripts/intermission.sh all-fast`.
 
 ### 1. Initialize
 ```bash
@@ -179,13 +179,7 @@ ta-the-attendant/
 ├── personalities/    # System prompts, LoRA adapters
 ├── avatars/          # Atlas PNGs, rig JSONs, skin packs
 └── licenses.db       # SQLCipher encrypted payment licenses
-```
-
-## License
-
-- **Open Source:** Mesh protocol, cryptography, CRDT engine, payment validation logic
-- **Proprietary:** Personality packs, voice models, avatar skins, avatar engine
-
+`
 ---
 
 **Powered by Rust. Owned by you.**
