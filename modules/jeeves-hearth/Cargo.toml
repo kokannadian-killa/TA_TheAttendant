@@ -1,0 +1,52 @@
+[package]
+name = "ta-jeeves-hearth"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+thiserror = { workspace = true }
+chrono = { workspace = true }
+async-trait = "0.1"
+uuid = { workspace = true }
+sha2 = "0.10"
+futures = "0.3"
+hex = "0.4"
+
+# T.A. integration
+ta-core = { path = "../../crates/ta-core" }
+ta-voice = { path = "../../crates/ta-voice" }
+ta-avatar = { path = "../../crates/ta-avatar" }
+ta-crypto = { path = "../../crates/ta-crypto" }
+
+# Audio/Video processing
+# ffmpeg-next = "6.1"  # Video compilation
+# rodio = "0.17"       # Audio playback
+# hound = "3.5"        # WAV handling
+
+# Image processing
+# image = "0.24"
+kamadak-exif = { version = "0.5", optional = true }
+
+# Document generation
+# printpdf = "0.7"
+# genpdf = "0.2"
+# tera = "1.19"        # Template engine for books
+
+# Face recognition for photo organization
+# dlib = "0.9"
+# rustface = "0.1"
+
+# Database
+rusqlite = { version = "0.30", features = ["bundled-sqlcipher"] }
+
+# Timeline / chronology
+petgraph = "0.6"
+
+[features]
+default = []
+exif-metadata = ["dep:kamadak-exif"]

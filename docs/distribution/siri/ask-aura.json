@@ -1,0 +1,35 @@
+{
+  "name": "ask AURA",
+  "siri_phrase": "Hey Siri, ask AURA",
+  "description": "Dictate a question, open the AURA PWA on your Estate hub with the query pre-filled.",
+  "base_url": "http://estate.local:8473/app/",
+  "import_url": "shortcuts://import-shortcut?url=http://estate.local:8473/siri/ask-aura.shortcut",
+  "steps": [
+    {
+      "action": "Dictate Text",
+      "identifier": "is.workflow.actions.dictatetext",
+      "notes": "Captures spoken question on device"
+    },
+    {
+      "action": "URL Encode",
+      "identifier": "is.workflow.actions.urlencode",
+      "input": "Dictated Text"
+    },
+    {
+      "action": "Text",
+      "identifier": "is.workflow.actions.text",
+      "template": "http://estate.local:8473/app/?q={URL Encoded Text}"
+    },
+    {
+      "action": "Open URLs",
+      "identifier": "is.workflow.actions.openurl",
+      "input": "Text"
+    }
+  ],
+  "requirements": [
+    "iPhone on same Wi-Fi as Estate hub",
+    "Estate running at http://estate.local:8473 (mDNS) or http://<pi-ip>:8473/app/",
+    "AURA PWA added to Home Screen (optional but recommended)"
+  ],
+  "generate": "python3 scripts/generate-siri-shortcut.py && python3 scripts/generate-qr.py"
+}

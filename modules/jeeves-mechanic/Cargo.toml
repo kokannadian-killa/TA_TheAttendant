@@ -1,0 +1,45 @@
+[package]
+name = "ta-jeeves-mechanic"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+thiserror = { workspace = true }
+chrono = { workspace = true }
+async-trait = "0.1"
+uuid = { workspace = true }
+
+# T.A. integration
+ta-core = { path = "../../crates/ta-core" }
+ta-voice = { path = "../../crates/ta-voice" }
+
+# OCR for diagrams and text
+# tesseract = "0.15"
+# leptess = "0.14"
+
+# Image analysis
+# image = "0.24"
+# opencv = "0.88"
+
+# Database for manuals and parts
+rusqlite = { version = "0.30", features = ["bundled-sqlcipher"] }
+
+# Search
+# tantivy = "0.21"  # Full-text search engine
+
+# Voice (already in ta-voice, but we need wake word)
+# porcupine = "..."  # Wake word detection
+
+# Barcode/QR scanning
+# quircs = "0.1"
+
+# Serial communication for OBD2
+# serialport = "4.3"
+
+# Bluetooth for tool connectivity
+# btleplug = "0.11"

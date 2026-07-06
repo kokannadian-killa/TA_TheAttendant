@@ -1,0 +1,20 @@
+{
+  "appId": "com.ta.attendant.mobile",
+  "appName": "T.A. the Attendant",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "Microphone": {
+      "permissions": [
+        "microphone"
+      ]
+    },
+    "Geolocation": {
+      "permissions": [
+        "location"
+      ]
+    }
+  }
+}

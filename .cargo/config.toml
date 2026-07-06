@@ -1,0 +1,15 @@
+# Workspace cargo config — T.A. the Attendant
+#
+# Native voice (whisper STT + Piper TTS) is opt-in via feature flag because
+# whisper-rs / ort add significant compile time. Enable for CP-02 dev work:
+#
+#   export TA_DEV_VOICE=1
+#   python3 scripts/build-ta.py --dev
+#
+# Or pass explicitly:
+#   cargo test -p ta-voice --features voice-whisper
+#   cargo build -p ta-core --features voice-native
+
+[alias]
+test-voice = "test -p ta-voice --features voice-whisper"
+check-voice = "check -p ta-voice --features voice-whisper"

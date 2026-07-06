@@ -1,0 +1,34 @@
+[package]
+name = "ta-jeeves-silo"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+thiserror = { workspace = true }
+chrono = { workspace = true }
+async-trait = "0.1"
+uuid = { workspace = true }
+rand = "0.8"
+sha2 = "0.10"
+base64 = "0.22"
+parking_lot = { workspace = true }
+ed25519-dalek = { version = "2.1", features = ["rand_core"] }
+
+# T.A. integration
+ta-core = { path = "../../crates/ta-core" }
+ta-mesh = { path = "../../crates/ta-mesh" }
+ta-crypto = { path = "../../crates/ta-crypto" }
+
+# CRDTs for collaborative editing
+automerge = "0.5"
+
+# Database for local sync
+rusqlite = { version = "0.30", features = ["bundled-sqlcipher"] }
+
+# WebRTC intentionally omitted — see p2p_video.rs stub interface.
+# libp2p is provided via ta-mesh (isolated silo namespace).

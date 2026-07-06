@@ -1,0 +1,20 @@
+[package]
+name = "ta-mobile-bridge"
+version = "0.1.0"
+edition = "2021"
+description = "Capacitor FFI bridge to ta-core for T.A. mobile"
+
+[lib]
+name = "ta_mobile_bridge"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+tokio = { workspace = true }
+anyhow = { workspace = true }
+chrono = { workspace = true }
+dirs = "5.0"
+ta-core = { path = "../ta-core" }
+ta-mesh = { path = "../ta-mesh" }
+
+[dev-dependencies]
+tempfile = "3.10"

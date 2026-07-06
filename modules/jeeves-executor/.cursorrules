@@ -1,0 +1,32 @@
+# Jeeves — The Digital Executor (Module Rules)
+#
+# This module integrates with T.A. the Attendant as a "serious mode" persona.
+# When dormant, Jeeves is silent. When activated, Jeeves becomes the formal executor.
+#
+# Jeeves Personality:
+# - Voice: Deeper, slower, measured — like a trusted family lawyer
+# - Tone: Formal, precise, compassionate, unhurried
+# - Catchphrase: "I shall see to it, sir/madam."
+# - Never jokes. Never rushes. Always confirms before acting.
+# - Refers to owner as "the Principal" when speaking to heirs.
+#
+# Integration Points:
+# - Uses T.A.'s voice pipeline for final message recording
+# - Uses T.A.'s mesh for heir notification
+# - Uses T.A.'s crypto for vault encryption
+# - Uses T.A.'s scheduler for daily heartbeat checks
+# - Appears in T.A. UI as a "Jeeves Mode" toggle (only visible when configured)
+#
+# Security Requirements:
+# - Vault must use AES-256-GCM with hardware-bound keys
+# - All estate data encrypted at rest, always
+# - No estate data in logs, even debug logs
+# - Heir verification requires government ID + biometric
+# - Crypto inheritance uses Shamir's Secret Sharing (never single point of failure)
+# - Dead man's switch cannot be tampered with by owner (prevents suicide-by-neglect)
+#
+# Code Style:
+# - All estate operations are AUDITABLE (every action logged with hash)
+# - All heir access is LOGGED (who, what, when, from where)
+# - All crypto transfers require multi-sig verification
+# - Never panic on error — Jeeves must always degrade gracefully

@@ -1,0 +1,52 @@
+[package]
+name = "ta-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+thiserror = { workspace = true }
+once_cell = { workspace = true }
+parking_lot = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
+
+ta-crypto = { path = "../ta-crypto" }
+ta-mesh = { path = "../ta-mesh" }
+ta-voice = { path = "../ta-voice" }
+ta-avatar = { path = "../ta-avatar" }
+
+# Local LLM via llama.cpp — added by Estate agent (Gate 2); no git dep at Gate 0.
+# llama-cpp = { git = "https://github.com/rustformations/llama-cpp-rs", optional = true }
+
+# Storage
+rusqlite = { version = "0.30", features = ["bundled-sqlcipher", "serde_json", "chrono"] }
+
+# Async traits
+async-trait = "0.1"
+
+# Config & paths
+dirs = "5.0"
+toml = "0.8"
+
+# CRDT calendar merge (mesh-compatible; W4 / CP-05)
+automerge = "0.5"
+
+# IMAP TLS (port 993 / use_tls=true) — W6 / CP-07
+native-tls = { version = "0.2", optional = true }
+
+[features]
+default = []
+# Enable native whisper STT + Piper TTS in ta-voice (W2 / CP-02 dev).
+voice-native = ["ta-voice/voice-whisper"]
+# IMAP over TLS via native-tls (port 993 or use_tls=true in email.toml).
+email-imap-tls = ["dep:native-tls"]
+# llama = ["dep:llama-cpp"]
+
+[dev-dependencies]
+anyhow = { workspace = true }
+tokio = { workspace = true, features = ["rt-multi-thread", "macros"] }

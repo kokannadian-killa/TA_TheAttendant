@@ -1,0 +1,12 @@
+# Desktop / mobile thin-client config — copy to ~/.ta/devices/<device_id>/config.toml
+# Routes LLM inference to the Estate hub over WebSocket (see WEBSOCKET.md).
+
+llm_mode = "estate"
+estate_ws_url = "ws://192.168.1.10:8473/ws"
+
+# Equivalent environment overrides:
+#   export TA_LLM_MODE=estate
+#   export TA_ESTATE_WS_URL=ws://192.168.1.10:8473/ws
+
+# Local chat memory persists on this device (not the hub):
+#   ~/.ta/devices/<device_id>/memory.db

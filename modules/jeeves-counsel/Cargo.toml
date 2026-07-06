@@ -1,0 +1,41 @@
+[package]
+name = "ta-jeeves-counsel"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+thiserror = { workspace = true }
+chrono = { workspace = true }
+async-trait = "0.1"
+uuid = { workspace = true }
+
+# T.A. integration
+ta-core = { path = "../../crates/ta-core" }
+
+# Document parsing
+# pdf-extract = "0.7"  # PDF text extraction
+# docx-rs = "0.8"      # Word document parsing
+# tesseract = "0.15"   # OCR for scanned documents
+
+# Text analysis / NLP
+regex = "1.10"
+# fancy-regex = "0.13" # Advanced pattern matching
+
+# Template engine for comparison
+# handlebars = "4.5"
+# tera = "1.19"
+
+# Document generation
+# printpdf = "0.7"
+# genpdf = "0.2"
+
+# Database for contract standards
+rusqlite = { version = "0.30", features = ["bundled-sqlcipher"] }
+
+# Diff engine for comparison
+# similar = "2.4"      // Text diffing

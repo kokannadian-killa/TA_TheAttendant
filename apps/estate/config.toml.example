@@ -1,0 +1,29 @@
+# T.A. Estate hub config — copy to ~/.ta/estate/config.toml
+# See apps/estate/WEBSOCKET.md for WebSocket protocol and data layout.
+
+[[family.members]]
+id = "sable"
+name = "Commander"
+attendant = "Sable"
+role = "parent"
+
+[[family.members]]
+id = "spark"
+name = "Sprout"
+attendant = "Spark"
+role = "child"
+
+[[family.members]]
+id = "vex"
+name = "Raven"
+attendant = "Vex"
+role = "teen"
+
+[[family.members]]
+id = "griff"
+name = "Chief"
+attendant = "Griff"
+role = "parent"
+
+# GGUF models: ~/.ta/estate/models/*.gguf (Q4_K_M preferred)
+# Run: python3 scripts/build-ta.py --download-models

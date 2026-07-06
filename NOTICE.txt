@@ -1,0 +1,49 @@
+The Attendant: Sovereign Edition (BASE)
+Copyright (c) 2026 Kaine Mathew Couture
+All rights reserved.
+
+Sovereign AI Technologies Inc. is a planned business name.
+All intellectual property rights are currently held by the author.
+Upon formal incorporation, rights will be assigned to the corporate entity.
+
+For licensing terms, see LICENSE and LICENSE-PROPRIETARY.md in the project root.
+
+BASE (The Attendant: Sovereign Edition)
+Copyright 2026 Kaine Mathew Couture.
+
+This product includes software developed by third parties under the following
+licenses:
+
+- llama.cpp (github.com/ggerganov/llama.cpp) — MIT License
+  Copyright (c) 2023-2024 The ggml authors
+
+- whisper.cpp (github.com/ggerganov/whisper.cpp) — MIT License
+  Copyright (c) 2023-2024 The ggml authors
+
+- libp2p-rs (github.com/libp2p/rust-libp2p) — MIT License
+  Copyright (c) 2018-2024 Protocol Labs
+
+- Automerge (github.com/automerge/automerge) — MIT License
+  Copyright (c) 2017-2024 Automerge contributors
+
+- Tauri (github.com/tauri-apps/tauri) — MIT / Apache-2.0 License
+  Copyright (c) 2020-2024 Tauri Programme
+
+- SQLCipher (github.com/sqlcipher/sqlcipher) — BSD-style License
+  Copyright (c) 2008-2024 Zetetic LLC
+
+- Piper (github.com/rhasspy/piper) — MIT License
+  Copyright (c) 2022-2024 Michael Hansen
+
+- Capacitor (github.com/ionic-team/capacitor) — MIT License
+  Copyright (c) 2015-2024 Drifty Co.
+
+This software uses models distributed under the following terms:
+- Dolphin-Llama-3.2-3B-GGUF — Apache 2.0 License (base model)
+- Mistral-7B-Instruct — Apache 2.0 License
+
+For full license texts, see the respective repositories.
+
+The proprietary components of BASE (avatar engine, personality packs,
+payments system, Jeeves modules) are licensed separately under
+LICENSE-PROPRIETARY.md and are NOT derived from the above third-party works.

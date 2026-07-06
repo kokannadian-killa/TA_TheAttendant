@@ -1,0 +1,34 @@
+name: T.A. CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+env:
+  TMPDIR: ${{ github.workspace }}/.tmp
+  CARGO_TARGET_DIR: ${{ github.workspace }}/.tmp/cargo-target
+
+jobs:
+  check-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Prep temp dirs
+        run: mkdir -p "$TMPDIR" "$CARGO_TARGET_DIR"
+
+      - name: cargo check --workspace
+        run: python3 scripts/build-ta.py --check
+
+      - name: cargo test --workspace (serial)
+        run: python3 scripts/build-ta.py --test
+
+      - name: CP automated prep
+        run: bash scripts/cp-all-prep.sh
+
+      - name: Intermission all-fast
+        run: bash scripts/intermission.sh all-fast

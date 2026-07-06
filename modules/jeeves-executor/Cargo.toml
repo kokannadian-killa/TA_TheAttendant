@@ -1,0 +1,51 @@
+[package]
+name = "ta-jeeves-executor"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+thiserror = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
+async-trait = "0.1"
+
+# T.A. core integration
+ta-core = { path = "../../crates/ta-core" }
+ta-crypto = { path = "../../crates/ta-crypto" }
+
+# Encryption for vault
+aes-gcm = "0.10"
+argon2 = "0.5"
+sha2 = "0.10"
+
+# Password generation
+rand = "0.8"
+
+# Document generation
+# handlebars = "4.5"  # For will templates
+# tera = "1.19"       # Template engine
+
+# QR codes for heir access
+# qrcode = "0.14"
+# image = "0.24"
+
+# Time-based triggers
+cron = "0.12"
+
+# File system watching for inventory
+notify = "6.1"
+
+# Encoding for encrypted blobs on disk
+hex = "0.4"
+
+# Secure deletion
+# secure-delete = "0.3"
+
+[features]
+default = []
+full = []

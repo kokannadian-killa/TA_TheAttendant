@@ -1,0 +1,45 @@
+[package]
+name = "ta-jeeves-focus"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+thiserror = { workspace = true }
+chrono = { workspace = true }
+async-trait = "0.1"
+
+# T.A. integration
+ta-core = { path = "../../crates/ta-core" }
+
+# Window management (platform-specific)
+# windows = "0.52"  # For Windows API
+# x11 = "2.21"      # For Linux X11
+# cocoa = "0.25"    # For macOS
+
+# Input monitoring
+# rdev = "0.5"      # Global input hook (keyboard/mouse)
+
+# Webcam / CV for eye tracking
+# opencv = "0.88"   # Computer vision
+# dlib = "0.9"      # Face/eye landmark detection
+
+# Audio analysis for stress detection
+# cpal = "0.15"     # Microphone access
+# rustfft = "6.1"   # FFT for voice stress analysis
+
+# Screen capture for context
+# scrap = "0.5"     # Screen capture
+
+# Notifications
+notify-rust = "4.11"
+
+# Time tracking
+cron = "0.12"
+
+# Focus music / ambient sound
+# rodio = "0.17"

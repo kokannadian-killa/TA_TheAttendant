@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Install ask AURA — Siri Shortcut</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #0a0a0f; color: #e0e0e0; padding: 1.5rem; max-width: 640px; margin: 0 auto; line-height: 1.5; }
+    h1 { font-size: 1.4rem; margin-bottom: 0.5rem; }
+    a { color: #00ff88; }
+    img { display: block; margin: 1rem auto; max-width: 240px; background: #fff; padding: 12px; border-radius: 12px; }
+    ol { padding-left: 1.2rem; }
+    code { background: #1a1a2e; padding: 2px 6px; border-radius: 4px; }
+    .card { background: #12121a; border: 1px solid #2a2a3a; border-radius: 12px; padding: 1rem; margin: 1rem 0; }
+  </style>
+</head>
+<body>
+  <h1>🎙️ Install “ask AURA”</h1>
+  <p>Say <strong>“Hey Siri, ask AURA”</strong> to dictate a question and open the AURA PWA on your home Estate hub.</p>
+
+  <div class="card">
+    <p><strong>Scan to import</strong> (same Wi‑Fi as Estate):</p>
+    <img src="ask-aura-qr.png" alt="QR code to import ask AURA shortcut" width="240" height="240">
+    <p><a href="shortcuts://import-shortcut?url=http://estate.local:8473/siri/ask-aura.shortcut">Tap to import shortcut</a></p>
+  </div>
+
+  <div class="card">
+    <h2>Manual install</h2>
+    <ol>
+      <li>Ensure Estate is running: <code>http://estate.local:8473</code> (or your Pi IP).</li>
+      <li>Open <a href="/app/">AURA PWA</a> once in Safari → Share → <strong>Add to Home Screen</strong>.</li>
+      <li>Download <a href="ask-aura.shortcut">ask-aura.shortcut</a> and open in Shortcuts.</li>
+      <li>Enable “Allow Untrusted Shortcuts” if prompted (Settings → Shortcuts).</li>
+      <li>Say: <strong>“Hey Siri, ask AURA”</strong> → speak your question.</li>
+    </ol>
+  </div>
+
+  <p><a href="/">← Estate admin</a> · <a href="/app/">Open AURA</a></p>
+</body>
+</html>

@@ -1,0 +1,22 @@
+[Unit]
+Description=T.A. the Attendant Estate Home Hub
+After=network.target
+
+[Service]
+Type=simple
+User=ta
+Group=ta
+WorkingDirectory=/opt/ta-estate
+ExecStart=/opt/ta-estate/estate --data-dir /var/lib/ta/estate --bind 0.0.0.0:8473
+Restart=on-failure
+RestartSec=5
+Environment=RUST_LOG=info
+
+# Hardening
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/ta/estate
+
+[Install]
+WantedBy=multi-user.target

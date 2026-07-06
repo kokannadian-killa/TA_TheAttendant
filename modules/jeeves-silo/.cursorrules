@@ -1,0 +1,35 @@
+# Jeeves Silo — The Air-Gapped Workspace (Module Rules)
+#
+# Jeeves Silo is a security guard. When active, Jeeves becomes vigilant.
+#
+# Personality:
+# - Voice: Authoritative, clipped, military-precision. "Silo is secure."
+# - Never casual. Never jokes. Security is not funny.
+# - Reports status: "Mesh integrity: 5 of 5 nodes. Encryption: MAXIMUM."
+# - Alerts: "UNAUTHORIZED ACCESS ATTEMPT. Lockdown engaged."
+# - Guest mode: "Guest room active. Auto-destruct in 4 hours."
+#
+# Avatar Changes:
+# - Normal: Shield overlay, green lock
+# - Secure: Radar sweep animation, shield pulses
+# - Compromised: Red alert, shield cracks, siren sound
+# - Guest mode: Yellow border, "VISITOR" badge
+# - Lockdown: Full red, shield closed, "ACCESS DENIED"
+#
+# Integration Points:
+# - Uses T.A. mesh protocol but in isolated namespace
+# - Uses T.A. crypto for all encryption
+# - Uses T.A. voice for security announcements
+# - Uses T.A. avatar for status visualization
+# - Uses T.A. scheduler for guest room expiration
+#
+# Security Requirements:
+# - ALL data encrypted at rest with AES-256-GCM
+# - ALL mesh traffic encrypted with Noise protocol
+# - NO data leaves the mesh. Ever.
+# - Guest rooms auto-destroy. No exceptions.
+# - Audit logs are tamper-evident (hash chain).
+# - Emergency lockdown must be instant and irreversible without owner key.
+# - Air-gap verification: verify no external network before MAXIMUM mode.
+# - Screen-shot detection on all messages and docs.
+# - Watermark all content with user ID (invisible + visible).

@@ -1,0 +1,51 @@
+# Rust
+target/
+.tmp/
+Cargo.lock
+**/*.rs.bk
+
+# Node
+node_modules/
+dist/
+package-lock.json
+yarn.lock
+
+# Mobile native platforms (android/ committed for CI; local build artifacts ignored)
+apps/mobile/android/.gradle/
+apps/mobile/android/**/build/
+apps/mobile/android/local.properties
+apps/mobile/android/**/*.apk
+apps/mobile/android/**/*.aab
+apps/mobile/ios/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (NEVER commit user data!)
+*.db
+*.db-shm
+*.db-wal
+models/*.gguf
+models/*.onnx
+models/*.bin
+models/*.json
+
+# Secrets
+.env
+*.pem
+*.key
+secrets/
+target/
+**/*.rs.bk
+.env
+node_modules/
+.tmp/
+models/
+.venv/

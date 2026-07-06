@@ -1,0 +1,60 @@
+{
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "transform": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "root",
+      "transform": [
+        0.0,
+        -40.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "mouth",
+      "parent": "head",
+      "transform": [
+        0.0,
+        17.0,
+        0.02,
+        1.0
+      ]
+    },
+    {
+      "name": "brow",
+      "parent": "head",
+      "transform": [
+        0.0,
+        -6.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "mesh_vertices": 48,
+  "mouth_region": "mouth",
+  "default_deform": {
+    "mouth_corner_left": [
+      0.0,
+      0.0
+    ],
+    "mouth_corner_right": [
+      0.0,
+      0.0
+    ],
+    "jaw_offset": 0.0,
+    "brow_left_lift": 0.04,
+    "brow_right_lift": 0.04,
+    "cheek_puff": 0.0
+  }
+}

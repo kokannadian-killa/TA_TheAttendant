@@ -1,0 +1,17 @@
+{
+  "name": "@ta/capacitor-mobile",
+  "version": "0.1.0",
+  "description": "T.A. mobile bridge — text query + Red Button mesh mock",
+  "main": "dist/plugin.cjs.js",
+  "module": "dist/esm/index.js",
+  "types": "dist/esm/index.d.ts",
+  "files": ["dist/", "android/"],
+  "capacitor": {
+    "android": {
+      "src": "android"
+    }
+  },
+  "scripts": {
+    "build": "echo 'inline plugin — no build step'"
+  }
+}

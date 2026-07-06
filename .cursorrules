@@ -1,0 +1,111 @@
+# T.A. the Attendant - Cursor Rules
+# Zero-server, local-first AI family butler with personalized talking avatars
+# INCLUDES: Secure Payment System with hardware-bound licensing
+
+## Product Name & Branding
+- Product: "T.A. the Attendant" (spoken as "Tee-Ay" or just "T.A.")
+- Tagline: "Your personal butler. Zero servers. Zero cloud."
+- Family members call their Attendant by name: Sable (Parent), Spark (Child), Vex (Teen), Griff (Parent)
+- Each Attendant is a unique character with voice, appearance, personality, and memory
+
+## Architecture Principles
+- ALL logic runs locally. NO cloud APIs. NO telemetry. NO hardcoded servers.
+- Rust core: LLM (llama.cpp GGUF), mesh (libp2p mDNS), crypto (AES-256), voice (whisper.cpp + Piper), avatar (2.5D rig), payment (Ed25519 + hardware binding)
+- UI: Desktop = Tauri (Rust + Svelte). Mobile = Capacitor (Web + Rust native plugin). Estate = headless Rust + web admin.
+- Every device is a peer. The Estate is the "heavy lifter" hosting the LLM. Phones fallback to local tiny models.
+- The Household Mesh uses mDNS/Bonjour discovery + QUIC P2P + CRDT sync. Works offline.
+
+## Payment System Architecture (ABSOLUTELY SAFE)
+- **Zero-server validation**: NO backend license server. NO cloud callbacks.
+- **Ed25519 signatures**: Vendor public key embedded in binary. Receipts signed offline.
+- **Hardware binding**: License bound to CPU serial + motherboard + disk UUID + MAC hash.
+- **SQLCipher storage**: All licenses encrypted with AES-256-GCM.
+- **Anti-replay**: Each transaction ID can only be redeemed once.
+- **Anti-tamper**: Debugger detection, root/jailbreak detection, binary integrity checks.
+- **Memory-only keys**: Encryption keys derived at runtime, never written to disk plaintext.
+- **Local-only**: Works completely offline after initial purchase. No phoning home.
+- **Product types**: PersonalityPacks, AvatarSkins, VoicePacks, EstateUpgrades, FamilyBundles, BaseStationHardware, SmartHomeModules, JeevesModules.
+- **No subscriptions**: All purchases are one-time perpetual licenses.
+
+## Security Model
+- AES-256-GCM for data at rest. Keys derived from PAKE + hardware binding.
+- Family mesh auth via PAKE during physical pairing (QR/NFC).
+- Kid Zones: Personal friend chats, private journals are walled off by default.
+- Parent can see WHAT the kid's T.A. did but not CONTENT of private convos.
+- NO plaintext logs. NO crash reporting to external servers.
+- The "Firing Protocol": User can tell T.A. to forget something. It wipes and confirms.
+
+## Code Style
+- Rust: tokio async, anyhow errors, serde serialization, tracing logs.
+- TypeScript/Svelte: Strict mode, no any, event-driven.
+- All file I/O async (tokio::fs).
+
+## LLM Integration
+- llama.cpp via llama-cpp-rs. GGUF models from local path.
+- Context: 4096 minimum. Q4_K_M quantization.
+- Each personality = system prompt + optional LoRA adapter in ~/.ta/personalities/
+- Estate runs heavy model (7B). Mobile runs tiny (3B) fallback.
+
+## Voice Pipeline
+- STT: whisper.cpp tiny model on-device. Real-time mic streaming.
+- TTS: Piper neural TTS. One voice model per Attendant (~50-100MB).
+- Lip Sync: TTS outputs phonemes → viseme mapping → mouth animation at 30fps.
+
+## Avatar Engine
+- 2.5D Live2D-style: PNG atlas + JSON rig. Deformable mesh via vertex shaders.
+- States: idle, listening, thinking, speaking, emotional overlays (neutral, happy, concerned, urgent, celebratory, sleepy, playful, stern).
+- Desktop: WebGL/Canvas in Tauri. Mobile: Native OpenGL ES or Skia.
+- Each Attendant has unique silhouette, posture, micro-expressions, and idle animations.
+
+## File Structure
+- ~/.ta/estate/       : Home hub data, LLM models, family vault
+- ~/.ta/devices/<id>/  : Per-device settings, Attendant memory, voice cache
+- ~/.ta/mesh/          : CRDT sync blobs, pending message queue
+- ~/.ta/personalities/ : System prompts, LoRA adapters, voice models
+- ~/.ta/avatars/       : Atlas PNGs, rig JSONs, skin packs
+- ~/.ta/licenses.db    : SQLCipher encrypted license store (payment system)
+
+## Build Targets
+- desktop: tauri build (Windows .msi, Linux .AppImage/.deb, macOS .dmg)
+- mobile: capacitor sync + android build / ios build
+- estate: cargo build --release --target aarch64-unknown-linux-gnu (Pi) or x86_64
+
+## Forbidden Patterns
+- NEVER import reqwest for external APIs (except user-configured IMAP/SMTP).
+- NEVER use Google Analytics, Firebase, Sentry, or any third-party telemetry.
+- NEVER store keys in code. Use OS keychain (keyring crate) or secure enclave.
+- NEVER block the main thread. LLM inference and voice go to background threads.
+- NEVER hardcode update servers. Updates via signed USB or LAN peer discovery.
+- NEVER store raw credit card data. Use platform-native payment APIs only (StoreKit, Billing Library, Stripe Elements).
+
+## Jeeves Extension Modules
+
+Six optional Jeeves addons live under `modules/jeeves-*`. Each implements `TAModule` in ta-core and is licensed via store SKUs (`MODULE-JEEVES-*`).
+
+| Module | Crate | SKU | Purpose |
+|--------|-------|-----|---------|
+| Executor | `jeeves-executor` | MODULE-JEEVES-EXECUTOR | Digital estate, dead man's switch, crypto inheritance |
+| Focus | `jeeves-focus` | MODULE-JEEVES-FOCUS | Focus mode, distraction blocking, cognitive OS |
+| Silo | `jeeves-silo` | MODULE-JEEVES-SILO | Air-gapped P2P workspace (requires Base Station) |
+| Mechanic | `jeeves-mechanic` | MODULE-JEEVES-MECHANIC | Tradesman voice assistant, OBD2, parts lookup |
+| Counsel | `jeeves-counsel` | MODULE-JEEVES-COUNSEL | Contract review, risk analysis, clause library |
+| Hearth | `jeeves-hearth` | MODULE-JEEVES-HEARTH | Family time capsule, interviews, life story export |
+
+### Integration
+- `ModuleRegistry` in ta-core gates modules by licensed SKU (`set_licensed_skus`)
+- Desktop UI: `ModulePanel.svelte` lists modules with license status and activate toggle
+- Tauri commands: `list_modules`, `get_module_status`, `activate_module` (stub until wired)
+- Generator: `scripts/generate-jeeves-modules.py` (idempotent re-run)
+
+### Module Personality Notes
+- **Executor**: Formal, precise, compassionate. "I shall see to it, sir/madam." Never jokes. Vault AES-256-GCM, Shamir crypto inheritance, auditable estate ops.
+- **Focus**: Stern butler. "Sir, I must insist." Webcam data never leaves device. Flow detection, kid mode, team dashboard.
+- **Silo**: Military-precision security guard. "Silo is secure." All mesh traffic Noise-encrypted. Guest rooms auto-destruct. Tamper-evident audit logs.
+- **Mechanic**: Gruff shop foreman. Trade slang, torque specs, OBD2. Voice optimized for noisy shops. All manuals/parts data local.
+- **Counsel**: Measured legal advisor. "I must advise against this clause, sir." Never uploads documents. Hardware-bound encrypted analysis.
+- **Hearth**: Warm family historian. Gentle interview pacing. All memories encrypted. Voice cloning requires explicit consent.
+
+### Security (all modules)
+- All module data encrypted at rest
+- No cloud APIs, no telemetry
+- Stub implementations use `todo!()` for heavy deps (opencv, webrtc, tesseract) until prioritized

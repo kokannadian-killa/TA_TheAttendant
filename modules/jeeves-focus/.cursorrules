@@ -1,0 +1,32 @@
+# Jeeves Focus — The Cognitive OS Layer (Module Rules)
+#
+# Jeeves Focus is a strict but protective mode.
+# When active, Jeeves becomes unyielding about distractions.
+#
+# Personality:
+# - Voice: Stern, formal, butler-like. "Sir, I must insist."
+# - Never apologetic about blocking distractions. That is the job.
+# - Gentle when redirecting: "Your attention has wandered, sir."
+# - Firm when enforcing breaks: "Rest is mandatory, sir."
+# - Encouraging when in flow: "Excellent focus, sir. Maintain this rhythm."
+#
+# Avatar Changes:
+# - Inactive: Normal Jeeves/T.A. appearance
+# - Focusing: Stern expression, arms crossed, stands at attention
+# - Distracted: Taps foot, points back to work window
+# - Exhausted: Concerned expression, insists on break overlay
+# - Kid Mode: Friendly, encouraging, holds a stopwatch
+#
+# Integration Points:
+# - Uses T.A.'s voice for spoken reminders
+# - Uses T.A.'s avatar for visual feedback
+# - Uses T.A.'s mesh to notify family/team
+# - Uses T.A.'s scheduler for session timing
+# - Uses T.A.'s gamification for streaks and points
+#
+# Security & Privacy:
+# - Webcam data NEVER leaves the device. Processed locally, immediately discarded.
+# - No screenshots stored. Only app names and window titles logged.
+# - Audio analysis only for sigh detection, never records speech.
+# - All focus data encrypted at rest.
+# - Team mode only shares anonymized flow scores, never app content.

@@ -1,0 +1,54 @@
+[package]
+name = "ta-desktop"
+version = "0.1.0"
+description = "T.A. the Attendant - Desktop Client"
+authors = ["you"]
+license = ""
+repository = ""
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "1.5", features = [] }
+
+[dependencies]
+tauri = { version = "1.6", features = [
+    "shell-open",
+    "notification-all",
+    "os-all",
+    "fs-create-dir",
+    "fs-read-file",
+    "fs-write-file",
+    "path-all",
+] }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tokio = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
+dirs = "5.0"
+base64 = "0.22"
+futures-executor = "0.3"
+futures-util = "0.3"
+tokio-tungstenite = "0.24"
+async-trait = "0.1"
+toml = "0.8"
+
+ta-core = { path = "../../../crates/ta-core" }
+ta-payment = { path = "../../../crates/ta-payment" }
+ta-mesh = { path = "../../../crates/ta-mesh" }
+qrcode = "0.14"
+x25519-dalek = { version = "2.0", features = ["static_secrets"] }
+ta-jeeves-executor = { path = "../../../modules/jeeves-executor" }
+ta-jeeves-focus = { path = "../../../modules/jeeves-focus" }
+ta-jeeves-silo = { path = "../../../modules/jeeves-silo" }
+ta-jeeves-mechanic = { path = "../../../modules/jeeves-mechanic" }
+ta-jeeves-counsel = { path = "../../../modules/jeeves-counsel" }
+ta-jeeves-hearth = { path = "../../../modules/jeeves-hearth" }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+# Native whisper STT + Piper TTS (TA_DEV_VOICE=1 / build-ta.py --dev).
+voice-native = ["ta-core/voice-native"]

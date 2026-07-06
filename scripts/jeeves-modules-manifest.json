@@ -1,0 +1,138 @@
+{
+  "modules": {
+    "counsel": {
+      "module": "counsel",
+      "crate_dir": "jeeves-counsel",
+      "generator": "/home/ko/Projects/T.A./Extention applications/part5.txt",
+      "output_dir": "modules/jeeves-counsel",
+      "file_count": 11,
+      "files": [
+        "modules/jeeves-counsel/.cursorrules",
+        "modules/jeeves-counsel/Cargo.toml",
+        "modules/jeeves-counsel/src/clause_library.rs",
+        "modules/jeeves-counsel/src/contract_templates.rs",
+        "modules/jeeves-counsel/src/document_parser.rs",
+        "modules/jeeves-counsel/src/industry_standards.rs",
+        "modules/jeeves-counsel/src/lib.rs",
+        "modules/jeeves-counsel/src/negotiation_engine.rs",
+        "modules/jeeves-counsel/src/plain_english.rs",
+        "modules/jeeves-counsel/src/risk_analyzer.rs",
+        "modules/jeeves-counsel/src/signature_checker.rs"
+      ]
+    },
+    "executor": {
+      "module": "executor",
+      "crate_dir": "jeeves-executor",
+      "generator": "/home/ko/Projects/T.A./Extention applications/part1.txt",
+      "output_dir": "modules/jeeves-executor",
+      "file_count": 11,
+      "files": [
+        "modules/jeeves-executor/.cursorrules",
+        "modules/jeeves-executor/Cargo.toml",
+        "modules/jeeves-executor/src/crypto_inheritance.rs",
+        "modules/jeeves-executor/src/dead_mans_switch.rs",
+        "modules/jeeves-executor/src/final_messages.rs",
+        "modules/jeeves-executor/src/heir_manager.rs",
+        "modules/jeeves-executor/src/inventory.rs",
+        "modules/jeeves-executor/src/legal_docs.rs",
+        "modules/jeeves-executor/src/lib.rs",
+        "modules/jeeves-executor/src/trigger_conditions.rs",
+        "modules/jeeves-executor/src/vault.rs"
+      ]
+    },
+    "focus": {
+      "module": "focus",
+      "crate_dir": "jeeves-focus",
+      "generator": "/home/ko/Projects/T.A./Extention applications/part2.txt",
+      "output_dir": "modules/jeeves-focus",
+      "file_count": 10,
+      "files": [
+        "modules/jeeves-focus/.cursorrules",
+        "modules/jeeves-focus/Cargo.toml",
+        "modules/jeeves-focus/src/cognitive_sensor.rs",
+        "modules/jeeves-focus/src/environment_controller.rs",
+        "modules/jeeves-focus/src/flow_detector.rs",
+        "modules/jeeves-focus/src/focus_sessions.rs",
+        "modules/jeeves-focus/src/kid_mode.rs",
+        "modules/jeeves-focus/src/lib.rs",
+        "modules/jeeves-focus/src/recovery_engine.rs",
+        "modules/jeeves-focus/src/team_dashboard.rs"
+      ]
+    },
+    "hearth": {
+      "module": "hearth",
+      "crate_dir": "jeeves-hearth",
+      "generator": "/home/ko/Projects/T.A./Extention applications/part6.txt",
+      "output_dir": "modules/jeeves-hearth",
+      "file_count": 12,
+      "files": [
+        "modules/jeeves-hearth/.cursorrules",
+        "modules/jeeves-hearth/Cargo.toml",
+        "modules/jeeves-hearth/src/export_engine.rs",
+        "modules/jeeves-hearth/src/family_tree.rs",
+        "modules/jeeves-hearth/src/interview_engine.rs",
+        "modules/jeeves-hearth/src/lib.rs",
+        "modules/jeeves-hearth/src/life_story_compiler.rs",
+        "modules/jeeves-hearth/src/memory_vault.rs",
+        "modules/jeeves-hearth/src/photo_organizer.rs",
+        "modules/jeeves-hearth/src/recipe_preserver.rs",
+        "modules/jeeves-hearth/src/timeline_view.rs",
+        "modules/jeeves-hearth/src/voice_oracle.rs"
+      ]
+    },
+    "mechanic": {
+      "module": "mechanic",
+      "crate_dir": "jeeves-mechanic",
+      "generator": "/home/ko/Projects/T.A./Extention applications/part4.txt",
+      "output_dir": "modules/jeeves-mechanic",
+      "file_count": 13,
+      "files": [
+        "modules/jeeves-mechanic/.cursorrules",
+        "modules/jeeves-mechanic/Cargo.toml",
+        "modules/jeeves-mechanic/src/customer_history.rs",
+        "modules/jeeves-mechanic/src/invoice_generator.rs",
+        "modules/jeeves-mechanic/src/lib.rs",
+        "modules/jeeves-mechanic/src/manual_library.rs",
+        "modules/jeeves-mechanic/src/obd2_integration.rs",
+        "modules/jeeves-mechanic/src/parts_lookup.rs",
+        "modules/jeeves-mechanic/src/safety_alerts.rs",
+        "modules/jeeves-mechanic/src/time_tracking.rs",
+        "modules/jeeves-mechanic/src/tool_inventory.rs",
+        "modules/jeeves-mechanic/src/visual_diagnosis.rs",
+        "modules/jeeves-mechanic/src/voice_interface.rs"
+      ]
+    },
+    "silo": {
+      "module": "silo",
+      "crate_dir": "jeeves-silo",
+      "generator": "/home/ko/Projects/T.A./Extention applications/part3.txt",
+      "output_dir": "modules/jeeves-silo",
+      "file_count": 12,
+      "files": [
+        "modules/jeeves-silo/.cursorrules",
+        "modules/jeeves-silo/Cargo.toml",
+        "modules/jeeves-silo/src/access_control.rs",
+        "modules/jeeves-silo/src/audit_log.rs",
+        "modules/jeeves-silo/src/collaborative_docs.rs",
+        "modules/jeeves-silo/src/distributed_files.rs",
+        "modules/jeeves-silo/src/encrypted_chat.rs",
+        "modules/jeeves-silo/src/guest_rooms.rs",
+        "modules/jeeves-silo/src/lib.rs",
+        "modules/jeeves-silo/src/mesh_cluster.rs",
+        "modules/jeeves-silo/src/p2p_video.rs",
+        "modules/jeeves-silo/src/shared_calendar.rs"
+      ]
+    }
+  },
+  "project_root": "/home/ko/Projects/T.A./ta-the-attendant",
+  "generators_dir": "/home/ko/Projects/T.A./Extention applications",
+  "generated_at": "2026-07-02T15:06:43.577756+00:00",
+  "selected": [
+    "counsel",
+    "executor",
+    "focus",
+    "hearth",
+    "mechanic",
+    "silo"
+  ]
+}

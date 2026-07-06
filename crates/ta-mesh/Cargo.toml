@@ -1,0 +1,44 @@
+[package]
+name = "ta-mesh"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = ["mesh-libp2p"]
+mesh-libp2p = ["dep:libp2p"]
+
+[dependencies]
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+thiserror = { workspace = true }
+chrono = { workspace = true }
+async-trait = "0.1"
+parking_lot = { workspace = true }
+rand = "0.8"
+futures = "0.3"
+
+# P2P networking (optional — disable with --no-default-features for CI without natives)
+libp2p = { version = "0.53", optional = true, features = ["mdns", "quic", "tcp", "noise", "yamux", "gossipsub", "macros", "tokio"] }
+
+# CRDTs
+automerge = "0.5"
+
+# Discovery
+mdns-sd = "0.10"
+
+# Serialization
+bytes = "1.5"
+postcard = { version = "1.0", features = ["use-std"] }
+uuid = { workspace = true }
+
+# Mesh encryption + key derivation
+ta-crypto = { path = "../ta-crypto" }
+
+# PAKE pairing ephemeral keys
+x25519-dalek = { version = "2.0", features = ["static_secrets"] }
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt-multi-thread", "macros"] }
