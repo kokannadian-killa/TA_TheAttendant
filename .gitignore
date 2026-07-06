@@ -50,3 +50,4 @@ node_modules/
 models/
 .venv/
 .cursor/
+.cursorrules
