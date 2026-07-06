@@ -39,13 +39,13 @@ Each family member gets their own Attendant — a unique AI character with a nam
 
 ```
 ┌─────────────────────────────────────────────┐
-│         T.A. SECURE PAYMENT SYSTEM           │
+│         T.A. SECURE PAYMENT SYSTEM          │
 ├─────────────────────────────────────────────┤
-│  Layer 1: Receipt Signature (Ed25519)      │
-│  Layer 2: Hardware Fingerprint Binding         │
-│  Layer 3: SQLCipher AES-256 Storage          │
-│  Layer 4: Memory-Only Key Derivation         │
-│  Layer 5: Anti-Tamper (Debugger/Root Check)  │
+│  Layer 1: Receipt Signature (Ed25519)       │
+│  Layer 2: Hardware Fingerprint Binding      │
+│  Layer 3: SQLCipher AES-256 Storage         │
+│  Layer 4: Memory-Only Key Derivation        │
+│  Layer 5: Anti-Tamper (Debugger/Root Check) │
 └─────────────────────────────────────────────┘
 ```
 
@@ -64,7 +64,7 @@ Each family member gets their own Attendant — a unique AI character with a nam
 - Avatar Skins ($3.99–$4.99) — Cyberpunk, Wizard, Astronaut, Military
 - Voice Packs ($4.99–$5.99) — British Butler, Cybernetic, Regional accents
 - Family Bundle ($24.99) — All personalities + skins + voices (save 40%)
-- Base Station Hardware ($79.99) — Physical kitchen orb device
+- Base Station Hardware ($79.99) — Physical kitchen orb device (Old Phone Or Laptop Works Until BaseStations Obtained)
 - Smart Home Module ($14.99) — Hue, Nest, Zigbee integration
 - Jeeves Extensions ($19.99–$29.99) — Executor, Focus, Silo, Mechanic, Counsel, Hearth
 
@@ -89,33 +89,26 @@ Regenerate scaffolds: `python3 scripts/generate-jeeves-modules.py`
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                 T.A. HOUSEHOLD MESH                          │
-│      (mDNS/Bonjour → QUIC P2P → CRDT Sync)                 │
+│                 T.A. HOUSEHOLD MESH                         │
+│      (mDNS/Bonjour → QUIC P2P → CRDT Sync)                  │
 ├─────────────────────────────────────────────────────────────┤
-│  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌──────────┐  │
-│  │  Parent  │  │   Kid    │  │   Teen   │  │  Estate  │  │
-│  │  Phone   │  │  Tablet  │  │  Phone   │  │   Hub    │  │
-│  │ (Sable)  │  │ (Spark)  │  │  (Vex)   │  │ (Brain)  │  │
-│  └──────────┘  └──────────┘  └──────────┘  └──────────┘  │
+│  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌──────────┐     │
+│  │  Parent  │  │   Kid    │  │   Teen   │  │  Estate  │     │
+│  │  Phone   │  │  Tablet  │  │  Phone   │  │   Hub    │     │
+│  │ (Sable)  │  │ (Spark)  │  │  (Vex)   │  │ (Brain)  │     │
+│  └──────────┘  └──────────┘  └──────────┘  └──────────┘     │
 └─────────────────────────────────────────────────────────────┘
 ```
 
 ## Quick Start
 
-**Contributors:** see [ROADMAP.md](ROADMAP.md) for the living checklist, checkpoints (CP-01…CP-08), and multitask agent waves. For **quick debug breaks** between waves, use [docs/DEBUG_CHECKLIST.md](docs/DEBUG_CHECKLIST.md) and `bash scripts/intermission.sh all-fast`.
+**Contributors:** see [ROADMAP.md] for the living checklist, checkpoints (CP-01…CP-08), and multitask agent waves. For **quick debug breaks** between waves, use [docs/DEBUG_CHECKLIST.md](docs/DEBUG_CHECKLIST.md) and `bash scripts/intermission.sh all-fast`.
 
 ### 1. Initialize
 ```bash
 python3 scripts/build-ta.py --init
 ```
-
-### 2. Open in Cursor
-```bash
-cursor .
-# The .cursorrules file gives Cursor full architectural context
-```
-
-### 3. Build
+### 2. Build
 ```bash
 # Desktop (Windows/Linux/macOS)
 python3 scripts/build-ta.py --desktop
@@ -137,7 +130,6 @@ python3 scripts/build-ta.py --all
 
 ```
 ta-the-attendant/
-├── .cursorrules              # Cursor AI context & rules
 ├── Cargo.toml                # Rust workspace root
 ├── crates/
 │   ├── ta-core/              # Attendant brain, personality, memory, scheduler
@@ -196,7 +188,7 @@ ta-the-attendant/
 
 ---
 
-**Built with Cursor. Powered by Rust. Owned by you.**
+**Powered by Rust. Owned by you.**
 
 
 ## License
