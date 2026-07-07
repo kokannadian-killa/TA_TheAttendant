@@ -1,0 +1,25 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml:2:13-83
+INJECTED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml:2:13-83
+INJECTED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml:2:13-83
+	package
+		INJECTED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml
+		ADDED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml:2:13-83
+		INJECTED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml
+	xmlns:android
+		ADDED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml:2:23-81
+uses-sdk
+INJECTED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml reason: use-sdk injection requested
+INJECTED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml
+INJECTED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml
+INJECTED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml
+INJECTED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml
+	android:targetSdkVersion
+		INJECTED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml
+		ADDED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml
+		INJECTED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml
+	android:minSdkVersion
+		INJECTED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml
+		ADDED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml
+		INJECTED from /home/ko/Projects/T.A./ta-the-attendant/apps/mobile/plugins/capacitor-ta-mobile/android/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest15786965913291452549.xml

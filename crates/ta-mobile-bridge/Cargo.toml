@@ -9,6 +9,7 @@ name = "ta_mobile_bridge"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
+openssl-sys = { version = "0.9", features = ["vendored"] }
 tokio = { workspace = true }
 anyhow = { workspace = true }
 chrono = { workspace = true }
